@@ -1,0 +1,5 @@
+{
+  "name": "Gemini 桌面宠物 (中文版)",
+  "description": "一个运行在浏览器中的交互式AI桌面宠物。支持 macOS 和 Windows 主题切换，由 Gemini 2.5 提供中文聊天能力，具备行走、睡觉、交互等功能。",
+  "requestFramePermissions": []
+}
